@@ -1,0 +1,5 @@
+{
+  "name": "Infix to Prefix",
+  "description": "An interactive web application that provides a step-by-step visual explanation of the conversion process from an infix to a prefix mathematical expression. It features user input, example expressions, and detailed graphical steps for educational purposes.",
+  "requestFramePermissions": []
+}
